@@ -69,6 +69,13 @@ This section contains:
 - **List of Team Members:** The names of all team members who contributed to this iteration are listed.
 
 
+## Run it locally
+```bash
+npm install
+cp .env.example .env.local   # add your Firebase web config
+npm run dev
+```
+
 ## Dependencies
 The following dependencies are used:
 - Firebase
